@@ -3,8 +3,8 @@
  "notes": "The VFX tab is new: Retouch, Remove, Tracker, People (blur, text and glow behind a person), No-Flicker, Slow motion, Film look, Titles, Counter, Typewriter and Split screen. New in Audio: Interviews (clean the sound, separate the voice), a much faster Separate a song. Warp, Sync and Auto are faster, and bins can be sorted with one click.",
  "package": {
   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/p-1.40.1.bin",
-  "size": 8276292,
-  "sha256": "894ea73ed2281a8b735bb3aa02a91429e4f26ca54dcb3ce9b105b8d9cc60e3cb",
+  "size": 8277133,
+  "sha256": "22c0d5ca818b068cb815ea6c1d1e1ceccc6e1dee8c7368bfaf344f4e47e2d98a",
   "locked": 1
  },
  "big": [
@@ -105,6 +105,13 @@
    "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/models/rife426.onnx",
    "size": 22767579,
    "sha256": "c1030f0af7ec8f96e830eddce89eeec0c8c5a17aaeeb46ff130f6d56158c591f"
+  }
+ ],
+ "codes": [
+  {
+   "salt": "1adfd96580017fa91df8bdd75e25f562",
+   "iv": "f4c60036f0fa613df90612a8",
+   "box": "3a571c730a83307c11b2041029df11568cc0d8ac8c71cfcfec992c4441df3284fcda0d92ea99840a00a67200da43f0a6"
   }
  ]
 }

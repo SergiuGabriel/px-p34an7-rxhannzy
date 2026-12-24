@@ -3,8 +3,8 @@
   "notes": "The VFX tab is new: Retouch, Remove, Tracker, People (blur, text and glow behind a person), No-Flicker, Slow motion, Film look, Titles, Counter, Typewriter and Split screen. New in Audio: Interviews (clean the sound, separate the voice), a much faster Separate a song. Warp, Sync and Auto are faster, and bins can be sorted with one click.",
   "package": {
     "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/WarpAutomation-1.40.1-code.zip",
-    "size": 90551612,
-    "sha256": "14361232d97d1e9f15128bf1c735a59b04502c413a77d01b9bddc5bd2cb41898"
+    "size": 90552463,
+    "sha256": "cd60a2044ff2618177179e8dbc9816fae80b7be1a177e822632c0bb9e911e6c3"
   },
   "bin": {
     "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/bin-2.zip",
