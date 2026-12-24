@@ -1,0 +1,109 @@
+{
+ "version": "1.40.1",
+ "notes": "The VFX tab is new: Retouch, Remove, Tracker, People (blur, text and glow behind a person), No-Flicker, Slow motion, Film look, Titles, Counter, Typewriter and Split screen. New in Audio: Interviews (clean the sound, separate the voice), a much faster Separate a song. Warp, Sync and Auto are faster, and bins can be sorted with one click.",
+ "package": {
+  "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/WarpAutomation-1.40.1-s.zip",
+  "size": 8248582,
+  "sha256": "869c2ed23e83305b61a91ab525a31253fbe11b87d99721080cff37f04bcb19c5"
+ },
+ "big": [
+  {
+   "path": "assets/look/camcorder_noise.mp4",
+   "size": 5237106,
+   "sha256": "dc5b00fac06b73f4424cd746fb5e4ba78fd3d47dfe3a523e7ec5080a1a63352c"
+  },
+  {
+   "path": "assets/look/film16_grain.mp4",
+   "size": 6288025,
+   "sha256": "912563dd96d5ca3298afe40db0fd0fafb4e4e78dc64abe5d4244266587f99e6b"
+  },
+  {
+   "path": "assets/look/film8_grain.mp4",
+   "size": 10817922,
+   "sha256": "b48903444ba94ec269d792c54284356ab3c681a100bf3108e0a414618bf56fe7"
+  },
+  {
+   "path": "assets/look/vhs_noise.mp4",
+   "size": 5252311,
+   "sha256": "5f420e5ab23901611efe65f4c6eef4ebcd68389ff19dfdd807abea0dbe1e47fa"
+  },
+  {
+   "path": "assets/voice/silero_vad.bin",
+   "size": 1111060,
+   "sha256": "9ef8af8b1870ede3a9822f960731539018f6576255e66a6d5bcf234debef800b"
+  },
+  {
+   "path": "bin/ffmpeg",
+   "size": 36766920,
+   "sha256": "a2ad6f0fc42a3c8f5183ef1d53e906d6bb35478d14a6b67175c30ce6c17e9214"
+  },
+  {
+   "path": "bin/mac-arm64/libonnxruntime.1.17.3.dylib",
+   "size": 23953216,
+   "sha256": "10c799d7e7140ff06250c5bdc0cfba0b37f8b8f5e0a614ce5e34d186bded73a8"
+  },
+  {
+   "path": "bin/mac-x64/libonnxruntime.1.17.3.dylib",
+   "size": 26692080,
+   "sha256": "921843baafe317971903b37a6355cdb977f39cc9fe4a891dba72ed6ea7b9541d"
+  },
+  {
+   "path": "bin/voice/mac-arm64/libonnxruntime.dylib",
+   "size": 29006384,
+   "sha256": "b0613d0ae53199a83b05fa48e169211498e9d40d54beaa372068ebe5ec5b0929"
+  },
+  {
+   "path": "bin/voice/mac-arm64/libsherpa-onnx-c-api.dylib",
+   "size": 7013208,
+   "sha256": "c9b16ee13da670f606815a4df73dcbd6e1f1749799205093c4edbd5c61621157"
+  },
+  {
+   "path": "bin/voice/mac-x64/libonnxruntime.dylib",
+   "size": 32315856,
+   "sha256": "2bf27180c09e6fd3f407c9ab25205ebf1ff95f2d53bfa35e35409b5849e0ac70"
+  },
+  {
+   "path": "bin/voice/mac-x64/libsherpa-onnx-c-api.dylib",
+   "size": 7562088,
+   "sha256": "8fe7e4637ea30a273fad79de640c4b926de511974876c593b3e5b214a5dc0ce3"
+  },
+  {
+   "path": "bin_slow/nets/follow.nn",
+   "size": 27859008,
+   "sha256": "71c4072b84209cb8d7293bd9116842c3c71e00b35ee97983ea81bae5ec6786c3"
+  },
+  {
+   "path": "bin_slow/nets/mesh.nn",
+   "size": 1184196,
+   "sha256": "2ef7d6860cf46da7c71ec2ee04ab6601e2a471d147338537209da905c76f2ca4"
+  },
+  {
+   "path": "bin_slow/nets/paint.nn",
+   "size": 52914176,
+   "sha256": "ca7a94bf0d58f02d3625565301421cdbde9043ff57896f9b7f216f53ee54caed"
+  },
+  {
+   "path": "bin_slow/nets/parts.nn",
+   "size": 5392984,
+   "sha256": "86938e5486645d5f744d1ceb10c9bbda5ac4a6d0995c812495838987f9dc1ab7"
+  },
+  {
+   "path": "bin_slow/nets/sky.nn",
+   "size": 2286404,
+   "sha256": "c1396192f7276254f2ffbe283679e929c86a7f3bcc6e922ff35f5223557c7edb"
+  },
+  {
+   "path": "bin_slow/nets/who.nn",
+   "size": 10049408,
+   "sha256": "2d27e03a1ec2856db1df849937a221ba4580f67939be12882801834f610a4c0a"
+  }
+ ],
+ "models": [
+  {
+   "file": "rife426.onnx",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/models/rife426.onnx",
+   "size": 22767579,
+   "sha256": "c1030f0af7ec8f96e830eddce89eeec0c8c5a17aaeeb46ff130f6d56158c591f"
+  }
+ ]
+}
