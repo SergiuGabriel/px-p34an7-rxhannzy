@@ -1,10 +1,10 @@
 {
- "version": "1.54.6",
- "notes": "The plugin is called boring. now. In Window › Extensions the new name shows from the next start of Premiere on\nVFX tab: Crop without loss (zoom into a clip and it stays sharp), Lens correction (a wide lens no longer bends walls), Light (lamps put in after filming), Focus (who is sharp, set after filming), Mask (a person or a thing cut out on its own track), Remove object (people and things go out of the clip, also when somebody stands in front of them), Retouch (even skin that stays sharp, face shape, make-up, no redness, no reflections in glasses, your own looks), Tracker, People (blur, text and glow behind a person), No-Flicker, Film look, Titles, Counter, Typewriter and Split screen\nSlow motion looks much more like it was filmed that way: fast hands come out clean, the smear of movement goes, strobe lights bend nothing, and the speed can ramp in, out or both\nStraighten works with every camera, and is about three times as fast\nAudio tab: Match two microphones, Interviews and Voice studio (a voice recorded far from the microphone or in noise gets clear), a much faster Separate a song\nSFX tab: Shape (drag a point and the sound turns dreamy, huge or under water)\nFind: say what you want to do and the right tool opens\nWarp, Sync and Auto are faster, and bins can be sorted with one click",
+ "version": "1.55.2",
+ "notes": "Repaired: Undo of Cut gaps, Auto selection and Multicam. With many cuts it did not come back, and with more than one project open it could take back steps in the other one. Now it always comes back, and no other project is touched\nRepaired: Remove nest, Adjustment layer + crop in a project without one, titles that landed in another sequence when it was changed while they were drawn\nThe plugin is called boring. now. In Window › Extensions the new name shows from the next start of Premiere on\nVFX tab: Crop without loss (zoom into a clip and it stays sharp), Lens correction (a wide lens no longer bends walls), Light (lamps put in after filming), Focus (who is sharp, set after filming), Mask (a person or a thing cut out on its own track), Remove object (people and things go out of the clip, also when somebody stands in front of them), Retouch (even skin that stays sharp, face shape, make-up, no redness, no reflections in glasses, your own looks), Tracker, People (blur, text and glow behind a person), No-Flicker, Film look, Titles, Counter, Typewriter and Split screen\nSlow motion is about a third faster on Apple chips and looks much more like it was filmed that way: fast hands come out clean, the smear of movement goes, strobe lights bend nothing, and the speed can ramp in, out or both\nStraighten works with every camera, and is about three times as fast\nAudio tab: Match two microphones, Interviews and Voice studio (a voice recorded far from the microphone or in noise gets clear), a much faster Separate a song\nSFX tab: Shape (drag a point and the sound turns dreamy, huge or under water)\nFind: say what you want to do and the right tool opens\nWarp, Sync and Auto are faster, and bins can be sorted with one click",
  "package": {
-  "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/p-1.54.6.bin",
-  "size": 8500247,
-  "sha256": "346177ed702e72c945f371b682a74b9e2848679da798c3a071c39661fb27bb46",
+  "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/p-1.55.2.bin",
+  "size": 8532133,
+  "sha256": "538b7f1eb7801a3236f48f0395bb9479016e6244967e42905d05419cefcb0f1c",
   "locked": 1
  },
  "big": [
@@ -199,6 +199,14 @@
    "sha256": "2ef7d6860cf46da7c71ec2ee04ab6601e2a471d147338537209da905c76f2ca4"
   },
   {
+   "path": "bin_slow/nets/move_1920x1088.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 11317800,
+   "sha256": "bdcfca03af79c15b6c04af4eb25d047ed16f4475f730fedf3a689c00a1b7e860",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/bdcfca03af79c15b.gz",
+   "gz": 1,
+   "zsize": 10610914
+  },
+  {
    "path": "bin_slow/nets/paint.nn",
    "size": 52914176,
    "sha256": "ca7a94bf0d58f02d3625565301421cdbde9043ff57896f9b7f216f53ee54caed"
@@ -237,9 +245,9 @@
  ],
  "codes": [
   {
-   "salt": "3e0f488979a95fa68e7b65ad0036c0e9",
-   "iv": "264b16f9ee0c3a784c88a1cb",
-   "box": "88db6d2c288ca8599b27cd80e566eb0bb103ead4234a3fd0534554b2e670f0960aac1640d07af2793ac408d7a1897105"
+   "salt": "b0bf289b6256666271e03f2a70ac7ffa",
+   "iv": "422b0313db18d49f807926f1",
+   "box": "849961d5dfaa04f51e591b1a7f9eaed33f0d8c015e193662a7f4e01d097a4402d5d50717d33d9cbd008c940fab381ba5"
   }
  ]
 }
