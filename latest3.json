@@ -1,10 +1,10 @@
 {
- "version": "1.40.1",
- "notes": "The VFX tab is new: Retouch, Remove, Tracker, People (blur, text and glow behind a person), No-Flicker, Slow motion, Film look, Titles, Counter, Typewriter and Split screen. New in Audio: Interviews (clean the sound, separate the voice), a much faster Separate a song. Warp, Sync and Auto are faster, and bins can be sorted with one click.",
+ "version": "1.54.6",
+ "notes": "The plugin is called boring. now. In Window › Extensions the new name shows from the next start of Premiere on\nVFX tab: Crop without loss (zoom into a clip and it stays sharp), Lens correction (a wide lens no longer bends walls), Light (lamps put in after filming), Focus (who is sharp, set after filming), Mask (a person or a thing cut out on its own track), Remove object (people and things go out of the clip, also when somebody stands in front of them), Retouch (even skin that stays sharp, face shape, make-up, no redness, no reflections in glasses, your own looks), Tracker, People (blur, text and glow behind a person), No-Flicker, Film look, Titles, Counter, Typewriter and Split screen\nSlow motion looks much more like it was filmed that way: fast hands come out clean, the smear of movement goes, strobe lights bend nothing, and the speed can ramp in, out or both\nStraighten works with every camera, and is about three times as fast\nAudio tab: Match two microphones, Interviews and Voice studio (a voice recorded far from the microphone or in noise gets clear), a much faster Separate a song\nSFX tab: Shape (drag a point and the sound turns dreamy, huge or under water)\nFind: say what you want to do and the right tool opens\nWarp, Sync and Auto are faster, and bins can be sorted with one click",
  "package": {
-  "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/WarpAutomation-1.40.1-s.zip",
-  "size": 8249433,
-  "sha256": "abf6fb29a0dc0b48ca70705d77aacd86f350e16947b01598505baf3184c09bd6"
+  "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/packages/WarpAutomation-1.54.6-s.zip",
+  "size": 8469130,
+  "sha256": "8be1754a4cd6c06d2ef353f52a4a2c7138392076d3d54eaa89ebdd8df170264a"
  },
  "big": [
   {
@@ -68,9 +68,129 @@
    "sha256": "8fe7e4637ea30a273fad79de640c4b926de511974876c593b3e5b214a5dc0ce3"
   },
   {
+   "path": "bin_slow/mac-arm64/wa_remove",
+   "size": 1062552,
+   "sha256": "b8156d5fa64d405742caa1d67ae556f5a733643b5d32ccad61ea93f9d1a93962",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/b8156d5fa64d4057.gz",
+   "gz": 1,
+   "zsize": 629319
+  },
+  {
+   "path": "bin_slow/mac-x64/wa_people",
+   "size": 1020635,
+   "sha256": "359ec74d46c819fe1f9c577a9e2cd89e235c79fd910a35182d58f7b22cccf631",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/359ec74d46c819fe.gz",
+   "gz": 1,
+   "zsize": 545203
+  },
+  {
+   "path": "bin_slow/mac-x64/wa_remove",
+   "size": 1419473,
+   "sha256": "c3fcee2d3bb1c02e76ade714e398b317a9f05995dcac85f54f41ea35c1e5ec63",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/c3fcee2d3bb1c02e.gz",
+   "gz": 1,
+   "zsize": 795798
+  },
+  {
+   "path": "bin_slow/nets/crop_clear_1312.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "be16bc38b9f114189df36993b414782f35f212087695e7b7380bc2adea36296c",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/be16bc38b9f11418.gz",
+   "gz": 1,
+   "zsize": 1312299
+  },
+  {
+   "path": "bin_slow/nets/crop_clear_1632.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "be16bc38b9f114189df36993b414782f35f212087695e7b7380bc2adea36296c",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/be16bc38b9f11418.gz",
+   "gz": 1,
+   "zsize": 1312299
+  },
+  {
+   "path": "bin_slow/nets/crop_clear_1920.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "be16bc38b9f114189df36993b414782f35f212087695e7b7380bc2adea36296c",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/be16bc38b9f11418.gz",
+   "gz": 1,
+   "zsize": 1312299
+  },
+  {
+   "path": "bin_slow/nets/crop_clear_704.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "be16bc38b9f114189df36993b414782f35f212087695e7b7380bc2adea36296c",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/be16bc38b9f11418.gz",
+   "gz": 1,
+   "zsize": 1312299
+  },
+  {
+   "path": "bin_slow/nets/crop_clear_992.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "be16bc38b9f114189df36993b414782f35f212087695e7b7380bc2adea36296c",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/be16bc38b9f11418.gz",
+   "gz": 1,
+   "zsize": 1312299
+  },
+  {
+   "path": "bin_slow/nets/crop_natural_1312.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "ad2cbf8c7a553c26fd33dd388dfa8893557302fc3241edd5416e99a795e1e156",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/ad2cbf8c7a553c26.gz",
+   "gz": 1,
+   "zsize": 1312190
+  },
+  {
+   "path": "bin_slow/nets/crop_natural_1632.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "ad2cbf8c7a553c26fd33dd388dfa8893557302fc3241edd5416e99a795e1e156",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/ad2cbf8c7a553c26.gz",
+   "gz": 1,
+   "zsize": 1312190
+  },
+  {
+   "path": "bin_slow/nets/crop_natural_1920.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "ad2cbf8c7a553c26fd33dd388dfa8893557302fc3241edd5416e99a795e1e156",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/ad2cbf8c7a553c26.gz",
+   "gz": 1,
+   "zsize": 1312190
+  },
+  {
+   "path": "bin_slow/nets/crop_natural_704.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "ad2cbf8c7a553c26fd33dd388dfa8893557302fc3241edd5416e99a795e1e156",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/ad2cbf8c7a553c26.gz",
+   "gz": 1,
+   "zsize": 1312190
+  },
+  {
+   "path": "bin_slow/nets/crop_natural_992.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 1415296,
+   "sha256": "ad2cbf8c7a553c26fd33dd388dfa8893557302fc3241edd5416e99a795e1e156",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/ad2cbf8c7a553c26.gz",
+   "gz": 1,
+   "zsize": 1312190
+  },
+  {
+   "path": "bin_slow/nets/depth_w.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 27839360,
+   "sha256": "263831b5b7f7ad3874e87f4f0719a326d9ec7e41cc110c84bacb0da1fdf06f98",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/263831b5b7f7ad38.gz",
+   "gz": 1,
+   "zsize": 25240833
+  },
+  {
    "path": "bin_slow/nets/follow.nn",
    "size": 27859008,
    "sha256": "71c4072b84209cb8d7293bd9116842c3c71e00b35ee97983ea81bae5ec6786c3"
+  },
+  {
+   "path": "bin_slow/nets/level.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 30229696,
+   "sha256": "9da33e328ae4a7278aa4848e7466397df456859d6965c6c565c25b219afd797d",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/9da33e328ae4a727.gz",
+   "gz": 1,
+   "zsize": 27781532
   },
   {
    "path": "bin_slow/nets/mesh.nn",
@@ -91,6 +211,14 @@
    "path": "bin_slow/nets/sky.nn",
    "size": 2286404,
    "sha256": "c1396192f7276254f2ffbe283679e929c86a7f3bcc6e922ff35f5223557c7edb"
+  },
+  {
+   "path": "bin_slow/nets/slow.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "size": 7586240,
+   "sha256": "3bc9064cf63b273148d99eff211eeffa204316ad1a33e5db35d97ef01645b7e1",
+   "url": "https://raw.githubusercontent.com/SergiuGabriel/px-p34an7-rxhannzy/main/files/3bc9064cf63b2731.gz",
+   "gz": 1,
+   "zsize": 7054558
   },
   {
    "path": "bin_slow/nets/who.nn",
